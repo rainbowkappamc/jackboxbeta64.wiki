@@ -1,4 +1,4 @@
-## BETA64 JACKBOX MOD VODS
+## Beta64 Stream VODs of Mod
 * 1.0 - Initial Version. : https://youtu.be/xiOI4eGG6k4 
 * 2.1 - Christmas 2021 : https://youtu.be/xPwCf7G-4zs
 * 2.6 - December 2021 QOL Update : https://youtu.be/0wakhd3KfRo
