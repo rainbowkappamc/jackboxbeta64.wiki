@@ -9,5 +9,5 @@
 ***
 
 ## Other Archival Footage
- V5 MOD MERCH OPENING - https://clips.twitch.tv/HyperThoughtfulRatMau5-e1x7iTTg6LvZu1Lz 
- V5 RELEASE TRAILER REACT - https://clips.twitch.tv/LazyTrappedHerbsHeyGirl-pxE5lYQeiEl97k-4
+ *  V5 MOD MERCH OPENING - https://clips.twitch.tv/HyperThoughtfulRatMau5-e1x7iTTg6LvZu1Lz 
+ * V5 RELEASE TRAILER REACT - https://clips.twitch.tv/LazyTrappedHerbsHeyGirl-pxE5lYQeiEl97k-4
