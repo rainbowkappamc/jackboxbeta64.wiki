@@ -1,10 +1,10 @@
 ## BETA64 JACKBOX MOD VODS
-* ## 1.0 - Initial Version. : https://youtu.be/xiOI4eGG6k4 
-* ## 2.1 - Christmas 2021 : https://youtu.be/xPwCf7G-4zs
-* ## 2.6 - December 2021 QOL Update : https://youtu.be/0wakhd3KfRo
-* ## 3.3 : Big Balls Update https://youtu.be/t8VGAk7Q4WM 
-* ## 4.0 : Christmas 2022 // Beta64's Holiday Special Update : https://youtu.be/xpX7xbFR_xQ 
-* ##  5.0 - Final Version // CNR Team Presents Trivia Beta Party 
+* 1.0 - Initial Version. : https://youtu.be/xiOI4eGG6k4 
+* 2.1 - Christmas 2021 : https://youtu.be/xPwCf7G-4zs
+* 2.6 - December 2021 QOL Update : https://youtu.be/0wakhd3KfRo
+* 3.3 : Big Balls Update https://youtu.be/t8VGAk7Q4WM 
+* 4.0 : Christmas 2022 // Beta64's Holiday Special Update : https://youtu.be/xpX7xbFR_xQ 
+* 5.0 - Final Version // CNR Team Presents Trivia Beta Party 
  ### VOD - https://youtu.be/av9JxhlmNaE
  ### MOD MERCH OPENING - https://clips.twitch.tv/HyperThoughtfulRatMau5-e1x7iTTg6LvZu1Lz 
  ### RELEASE TRAILER REACT - https://clips.twitch.tv/LazyTrappedHerbsHeyGirl-pxE5lYQeiEl97k-4
