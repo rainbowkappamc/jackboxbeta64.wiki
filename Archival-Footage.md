@@ -5,6 +5,6 @@
 * 3.3 : Big Balls Update https://youtu.be/t8VGAk7Q4WM 
 * 4.0 : Christmas 2022 // Beta64's Holiday Special Update : https://youtu.be/xpX7xbFR_xQ 
 * 5.0 - Final Version // CNR Team Presents Trivia Beta Party 
- ### VOD - https://youtu.be/av9JxhlmNaE
- ### MOD MERCH OPENING - https://clips.twitch.tv/HyperThoughtfulRatMau5-e1x7iTTg6LvZu1Lz 
- ### RELEASE TRAILER REACT - https://clips.twitch.tv/LazyTrappedHerbsHeyGirl-pxE5lYQeiEl97k-4
+ * VOD - https://youtu.be/av9JxhlmNaE
+ * MOD MERCH OPENING - https://clips.twitch.tv/HyperThoughtfulRatMau5-e1x7iTTg6LvZu1Lz 
+ * RELEASE TRAILER REACT - https://clips.twitch.tv/LazyTrappedHerbsHeyGirl-pxE5lYQeiEl97k-4
