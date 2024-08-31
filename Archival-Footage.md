@@ -11,3 +11,5 @@
 ## Other Archival Footage
  *  V5 MOD MERCH OPENING - https://clips.twitch.tv/HyperThoughtfulRatMau5-e1x7iTTg6LvZu1Lz 
  * V5 RELEASE TRAILER REACT - https://clips.twitch.tv/LazyTrappedHerbsHeyGirl-pxE5lYQeiEl97k-4
+ * Trivia Beta64 Party Youtube Playlist (RainbowKappa) - https://www.youtube.com/playlist?list=PLlX1VfsC0AzxSk7pPpw7N9jTW9eQzSVUf
+ * Scott Boat Youtube Playlist (RainbowKappa) - https://www.youtube.com/playlist?list=PLlX1VfsC0AzyxTj0RQCKvyFLra-10H_or
