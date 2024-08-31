@@ -9,7 +9,15 @@
 ***
 
 ## Other Archival Footage
- *  V5 MOD MERCH OPENING - https://clips.twitch.tv/HyperThoughtfulRatMau5-e1x7iTTg6LvZu1Lz 
+ * V5 MOD MERCH OPENING - https://clips.twitch.tv/HyperThoughtfulRatMau5-e1x7iTTg6LvZu1Lz 
  * V5 RELEASE TRAILER REACT - https://clips.twitch.tv/LazyTrappedHerbsHeyGirl-pxE5lYQeiEl97k-4
  * Trivia Beta64 Party Youtube Playlist (RainbowKappa) - https://www.youtube.com/playlist?list=PLlX1VfsC0AzxSk7pPpw7N9jTW9eQzSVUf
  * Scott Boat Youtube Playlist (RainbowKappa) - https://www.youtube.com/playlist?list=PLlX1VfsC0AzyxTj0RQCKvyFLra-10H_or
+
+***
+
+## Soundtrack 
+
+ * KHInsider Release - https://downloads.khinsider.com/game-soundtracks/album/trivia-beta-party-2023 
+ * Github Release - https://github.com/rainbowkappamc/jackboxbeta64/releases/download/V5-release/Jackbox_Mod_OSTs.zip
+ * V5 Development Soundtrack (With Placeholder/Non-Original BGM) - https://github.com/rainbowkappamc/jackboxbeta64/tree/main/soundtrack
