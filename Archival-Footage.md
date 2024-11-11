@@ -19,7 +19,6 @@
 ## Soundtrack 
 
  * KHInsider Soundtrack Release - https://downloads.khinsider.com/game-soundtracks/album/trivia-beta-party-2023 
- * Github Soundtrack Release - https://github.com/rainbowkappamc/jackboxbeta64/releases/download/V5-release/Jackbox_Mod_OSTs.zip
- * V5 Development Soundtrack (With Placeholder/Non-Original BGM) - https://github.com/rainbowkappamc/jackboxbeta64/tree/main/soundtrack
+ * Github Soundtrack Release (With Placeholder/Non-Original BGM) - https://github.com/rainbowkappamc/jackboxbeta64/releases/download/V5-release/Jackbox_Mod_OSTs.zip
  * Scott Boat - Youtube Soundtrack Release - https://www.youtube.com/playlist?list=PLlX1VfsC0AzxCOLvqW-wHr8NVkHsl74TJ
  * Trivia Beta64 Party - Youtube Soundtrack Release - https://www.youtube.com/playlist?list=PLlX1VfsC0AzxdEgAgvPb2S_eE2kwgu5B5
