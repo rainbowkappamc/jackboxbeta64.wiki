@@ -43,7 +43,8 @@ This has been available in the discord for the mod with it being a purely archiv
   - QuiplashContent - Content referenced by QuiplashContent.jet
   - TDFinalRound - Content referenced by TDFinalRound.jet
   - TDMindMeld - Content referenced by TDMindMeld.jet
-  TRIVIA BETA PARTY SPECIFIC
+
+###   TRIVIA BETA PARTY SPECIFIC
   - TDRules - Modded Content for TDRules
   - DevContent - Holds Content Not to include in release
  - videos - .usm videos for various parts of the game
