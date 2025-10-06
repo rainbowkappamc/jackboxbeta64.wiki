@@ -45,13 +45,13 @@ This has been available in the discord for the mod with it being a purely archiv
   - TDMindMeld - Content referenced by TDMindMeld.jet
 
 ###   TRIVIA BETA PARTY SPECIFIC
+
   - TDRules - Modded Content for TDRules
   - DevContent - Holds Content Not to include in release
  - videos - .usm videos for various parts of the game
  - TalkshowExport - contains game elements such as in Actions , which contains each scene's graphics, audio, and scene-specific code 
   - project - Playback.swf and Loadui.swf are engine dependencies for game
    - actions - contains scene-specific graphics, sounds, and code
-
     - 12014.swf - Credits
     - 12171.swf - Dictation
     - 12033.swf - Questions
@@ -78,7 +78,6 @@ This has been available in the discord for the mod with it being a purely archiv
     - 12028.swf - Scoreboard 
     - 12015.swf - Killing Room Intro
     - 12019.swf - Final Round
-
    - data - contains subtitles and data relating to what is in the game , like a game database
    - media - contains all the game's dialogue unrelated to the Host.bank for Dictation
    - plugins - contains engine ui
